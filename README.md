@@ -4,6 +4,7 @@
 ![Deploy](https://img.shields.io/github/actions/workflow/status/venom20021/B.A.R-Q-AI/deploy.yml?branch=master&label=Deploy&logo=github)
 ![Release](https://img.shields.io/github/v/release/venom20021/B.A.R-Q-AI?label=Release&logo=github)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sai--prabhat.vercel.app-blue.svg)](https://sai-prabhat.vercel.app)
 
 **BARQ** is a voice-first AI desktop assistant that combines wake word detection, natural language understanding, and automation into a single, cross-platform application. Think Alexa for your computer — control apps, search jobs, create content, and more, all by voice.
 
@@ -670,6 +671,10 @@ curl -X POST http://127.0.0.1:8956/voice/chat \
 ```
 
 ---
+
+## Related Projects
+- [**Personal Portfolio 2026**](https://sai-prabhat.vercel.app) — Interactive portfolio site built with Next.js, Framer Motion, and the AI SDK, featuring an AI Code Mentor powered by Groq Llama 3.3 70B. [Source](https://github.com/venom20021/Personal_Portfolio)
+- [**Real-time Collaborative Whiteboard**](https://github.com/venom20021/real_time_collaborative_whiteboard) — Multi-user whiteboard with real-time synchronization via Yjs CRDTs and Socket.io.
 
 ## License
 
