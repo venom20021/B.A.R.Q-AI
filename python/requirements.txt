@@ -92,7 +92,7 @@ watchdog>=4.0.0
 
 # Utilities
 python-dotenv>=1.0.1
-rich>=13.8.0
+rich>=15.0.0
 
 # PDF text extraction (resume upload)
 PyMuPDF>=1.25.0
