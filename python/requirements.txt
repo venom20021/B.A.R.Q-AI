@@ -95,7 +95,7 @@ python-dotenv>=1.0.1
 rich>=13.8.0
 
 # PDF text extraction (resume upload)
-PyMuPDF>=1.25.0
+PyMuPDF>=1.28.2
 pypdf>=5.0
 
 # Pipecat voice agent dependencies (install conditionally)
