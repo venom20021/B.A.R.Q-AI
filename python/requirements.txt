@@ -63,7 +63,7 @@ lancedb>=0.11.0
 sentence-transformers>=3.1.1
 
 # In-memory audio decode (PyAV)
-av>=14.0.0
+av>=18.1.0
 
 # Web & Media
 spotipy>=2.24.0
@@ -102,7 +102,7 @@ pypdf>=5.0
 # faster-whisper>=1.0.0  # local STT (Whisper)
 # edge-tts>=6.0.0       # local TTS
 # piper-tts>=1.2.0      # alternative local TTS
-# av>=14.0.0             # MP3 decoding for edge-tts (already present above)
+# av>=18.1.0             # MP3 decoding for edge-tts (already present above)
 
 # Gemini AI Vision
 google-genai>=1.0.0
